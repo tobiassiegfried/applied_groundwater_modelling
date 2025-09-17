@@ -176,3 +176,7 @@ config.py
 SUPPORT_REPO/src/scripts/scripts_limmat_data_preprocessing/time_series_decomposition.png
 SUPPORT_REPO/src/scripts/scripts_limmat_data_preprocessing/seasonal_pattern.png
 SUPPORT_REPO/src/scripts/scripts_limmat_data_preprocessing/groundwater_visualization.png
+
+# Ignore Quarto generated files
+README.html
+README_files/
