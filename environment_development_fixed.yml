@@ -1,0 +1,39 @@
+name: gw_course_development
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - statsmodels
+  - scipy
+  - matplotlib
+  - ipywidgets
+  - pandas
+  - pre-commit
+  - elevation
+  - numpy
+  - jupyterlab
+  - gdal
+  - flopy
+  - folium
+  - rasterio
+  - geopandas
+  - scikit-image
+  - contextily
+  - matplotlib-scalebar
+  - seaborn
+  - ipympl
+  - ipython
+  - pyyaml
+  - graphviz
+  - psutil
+  - python-graphviz
+  - pykrige
+  - pyproj
+  - shapely
+  - yaml
+  - requests
+  - plotly
+  - affine
+  - rasterstats
+  - porespy
